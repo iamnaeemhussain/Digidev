@@ -25,6 +25,24 @@ test('desktop sections render and the page is accessible', async ({ page }) => {
   expect(errors).toEqual([]);
 });
 
+test('DigiDex branding is consistent across the site', async ({ page }) => {
+  await open(page);
+  await expect(page).toHaveTitle('DigiDex | Websites That Grow Your Business');
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /^DigiDex builds/);
+  await expect(page.locator('meta[property="og:title"]')).toHaveAttribute('content', /^DigiDex/);
+  await expect(page.locator('header .logo')).toHaveText('DigiDex.');
+  await expect(page.locator('footer .logo')).toHaveText('DigiDex.');
+  await expect(page.locator('.hero__description')).toContainText('DigiDex');
+  await expect(page.getByRole('navigation').getByRole('link', { name: 'Why DigiDex' })).toHaveAttribute('href', '#why-digidex');
+  await expect(page.locator('#why-digidex')).toHaveCount(1);
+  await expect(page.locator('#why-digidev')).toHaveCount(1);
+  await expect(page.locator('.contact__details a').first()).toHaveAttribute('href', 'mailto:hello@digidex.studio');
+  expect(decodeURIComponent(await page.locator('.whatsapp-button').getAttribute('href'))).toContain('Hi DigiDex!');
+  await expect(page.locator('body')).not.toContainText(/DigiDev|digidev/i);
+  const socialCard = await page.request.get('/social-card.svg');
+  expect(await socialCard.text()).toContain('DigiDex');
+});
+
 test('portfolio filters, FAQ, and pricing selection work', async ({ page }) => {
   await open(page);
   await page.getByRole('button', { name: 'Landing pages', exact: true }).click();

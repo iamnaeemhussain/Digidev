@@ -4,7 +4,7 @@ import { createContactMiddleware } from './server/contact.js';
 
 function contactApi() {
   return {
-    name: 'digidev-contact-api',
+    name: 'digidex-contact-api',
     configureServer(server) { server.middlewares.use(createContactMiddleware()); },
     configurePreviewServer(server) { server.middlewares.use(createContactMiddleware()); },
   };

@@ -10,7 +10,7 @@ import { serviceOptions, validateContact } from '../src/validation.js';
 const valid = { name: 'Ada Lovelace', email: 'ada@example.com', business: 'Example Studio', service: 'Business website', message: 'I would love a new website for my business.' };
 
 async function fixture(t, options = {}) {
-  const directory = await mkdtemp(path.join(tmpdir(), 'digidev-test-'));
+  const directory = await mkdtemp(path.join(tmpdir(), 'digidex-test-'));
   const storagePath = path.join(directory, 'leads.jsonl');
   const middleware = createContactMiddleware({ storagePath, ...options });
   const server = createServer((req, res) => middleware(req, res, () => { res.statusCode = 404; res.end(); }));

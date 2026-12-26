@@ -4,7 +4,7 @@ import {
 } from 'lucide-react';
 
 export const navigation = [
-  { label: 'Why DigiDev', href: '#why-digidev' },
+  { label: 'Why DigiDex', href: '#why-digidex' },
   { label: 'Services', href: '#services' },
   { label: 'Our Work', href: '#work' },
   { label: 'Pricing', href: '#pricing' },
@@ -45,7 +45,7 @@ export const process = [
 ];
 
 export const testimonials = [
-  { quote: 'DigiDev made the whole process feel simple. The website looks incredible, and it finally feels like us.', name: 'Alex Morgan', role: 'Founder, small business', initials: 'AM', color: 'mint' },
+  { quote: 'DigiDex made the whole process feel simple. The website looks incredible, and it finally feels like us.', name: 'Alex Morgan', role: 'Founder, small business', initials: 'AM', color: 'mint' },
   { quote: 'They didn’t just ask what we wanted. They asked what our customers needed. That made all the difference.', name: 'Jordan Lee', role: 'Marketing lead, growing brand', initials: 'JL', color: 'purple' },
   { quote: 'Fast, thoughtful, and easy to work with. Exactly the kind of partner a growing business needs.', name: 'Sam Patel', role: 'Owner, local business', initials: 'SP', color: 'orange' },
 ];
@@ -67,9 +67,9 @@ export const faqs = [
 
 export { serviceOptions } from './validation.js';
 
-export const contactEmail = import.meta.env.VITE_CONTACT_EMAIL || 'hello@digidev.studio';
+export const contactEmail = import.meta.env.VITE_CONTACT_EMAIL || 'hello@digidex.studio';
 const whatsappNumber = (import.meta.env.VITE_WHATSAPP_NUMBER || '').replace(/\D/g, '');
-export const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Hi DigiDev! I’d love to talk about a website for my business.')}`;
+export const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Hi DigiDex! I’d love to talk about a website for my business.')}`;
 export const socialLinks = [
   { name: 'LinkedIn', href: import.meta.env.VITE_LINKEDIN_URL || 'https://www.linkedin.com/', icon: 'linkedin' },
   { name: 'Instagram', href: import.meta.env.VITE_INSTAGRAM_URL || 'https://www.instagram.com/', icon: 'instagram' },
