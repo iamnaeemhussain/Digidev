@@ -1,6 +1,6 @@
-# DigiDev
+# DigiDex
 
-A responsive, conversion-focused website for DigiDev, a web development agency. Built with React, Vite, and locally bundled fonts. The site includes a functional quote form, project filtering, accessible FAQ accordions, mobile navigation, and SEO/social metadata.
+A responsive, conversion-focused website for DigiDex, a web development agency. Built with React, Vite, and locally bundled fonts. The site includes a functional quote form, project filtering, accessible FAQ accordions, mobile navigation, and SEO/social metadata.
 
 ## Run locally
 
@@ -22,7 +22,7 @@ The production server listens on `0.0.0.0:4173` by default; set `PORT` to change
 
 Copy `.env.example` to `.env` and set your real business details before launch:
 
-- `VITE_CONTACT_EMAIL`: the public email address. The default `hello@digidev.studio` is a placeholder, not a verified mailbox.
+- `VITE_CONTACT_EMAIL`: the public email address. The default `hello@digidex.studio` is a placeholder, not a verified mailbox.
 - `VITE_WHATSAPP_NUMBER`: international digits only, without `+`, spaces, or punctuation. With no number, the WhatsApp button opens a share/recipient chooser rather than a direct agency chat.
 - `VITE_LINKEDIN_URL`, `VITE_INSTAGRAM_URL`, `VITE_FACEBOOK_URL`: replace the generic network links with your profiles.
 - `LEAD_WEBHOOK_URL`: optional server-side URL for lead notifications or a CRM. Failed notifications are logged; the lead is still stored locally.

@@ -34,4 +34,4 @@ const server = createServer((req, res) => {
   });
 });
 
-server.listen(port, '0.0.0.0', () => console.log(`DigiDev is listening on http://0.0.0.0:${port}`));
+server.listen(port, '0.0.0.0', () => console.log(`DigiDex is listening on http://0.0.0.0:${port}`));

@@ -64,7 +64,7 @@ img { display: block; max-width: 100%; }
 .header__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
 .logo { display: inline-flex; align-items: center; gap: 8px; flex: 0 0 auto; font-family: var(--heading-font); font-size: 27px; font-weight: 700; letter-spacing: -1.6px; line-height: 1; }
 .logo-mark { color: var(--accent); flex: none; }
-.logo-dev { color: #f3f7fb; }
+.logo-dex { color: #f3f7fb; }
 .logo-dot { color: var(--accent); }
 .navigation { display: flex; align-items: center; gap: 32px; margin-left: 54px; }
 .navigation > a { font-size: 13px; color: #a4b2c1; font-weight: 500; position: relative; white-space: nowrap; transition: color .2s; }

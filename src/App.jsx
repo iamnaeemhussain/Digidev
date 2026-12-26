@@ -13,14 +13,14 @@ import { validateContact } from './validation.js';
 
 function Logo({ footer = false }) {
   return (
-    <a className={`logo${footer ? ' logo--footer' : ''}`} href="#home" aria-label="DigiDev home">
+    <a className={`logo${footer ? ' logo--footer' : ''}`} href="#home" aria-label="DigiDex home">
       <svg className="logo-mark" width="35" height="35" viewBox="0 0 35 35" fill="none" aria-hidden="true">
         <path d="M3 5h13.5C26 5 32 10.2 32 17.5S26 30 16.5 30H3V5Z" stroke="currentColor" strokeWidth="3.3" strokeLinejoin="round" />
         <path d="M11 12.3h5.1c4.9 0 7.6 1.9 7.6 5.2s-2.7 5.2-7.6 5.2H11v-10.4Z" fill="currentColor" />
         <path d="M1 17.5h13" stroke="#08121e" strokeWidth="4" />
         <path d="M1 17.5h12" stroke="currentColor" strokeWidth="2.4" />
       </svg>
-      <span>Digi<span className="logo-dev">Dev</span><span className="logo-dot">.</span></span>
+      <span>Digi<span className="logo-dex">Dex</span><span className="logo-dot">.</span></span>
     </a>
   );
 }
@@ -97,9 +97,9 @@ function Dashboard() {
       <div className="visual-dot visual-dot--two" aria-hidden="true" />
       <img className="hero-sculpture" src="/images/hero-orbit.png" alt="" fetchPriority="high" width="1024" height="1024" />
       <div className="dashboard">
-        <div className="dashboard__top"><div className="window-dots"><i /><i /><i /></div><div className="dashboard__url"><ShieldCheck size={10} /> digidev.studio</div><span className="dashboard__more">•••</span></div>
+        <div className="dashboard__top"><div className="window-dots"><i /><i /><i /></div><div className="dashboard__url"><ShieldCheck size={10} /> digidex.studio</div><span className="dashboard__more">•••</span></div>
         <div className="dashboard__body">
-          <div className="dashboard__nav"><span><i />digi<span>dev.</span></span><span>Overview <ChevronDown size={9} /></span><span className="dashboard__avatar">D</span></div>
+          <div className="dashboard__nav"><span><i />digi<span>dex.</span></span><span>Overview <ChevronDown size={9} /></span><span className="dashboard__avatar">D</span></div>
           <div className="dashboard__heading"><div><span>YOUR BUSINESS, IN MOTION.</span><h3>Let’s grow<span>.</span></h3></div><span className="dashboard__live"><i /> Live overview</span></div>
           <div className="dashboard__stats"><div><span>Visitors</span><strong>12,840<small>↗ 24.8%</small></strong></div><div><span>Conversions</span><strong>1,284<small>↗ 18.6%</small></strong></div><div><span>Growth</span><strong>32.6%<small>↗ 8.2%</small></strong></div></div>
           <div className="dashboard__chart"><div><span>Growth overview</span><span>Last 6 months <ChevronDown size={9} /></span></div><svg viewBox="0 0 360 100" fill="none" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="chartFill" x1="0" y1="0" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stopColor="#38e2c3" stopOpacity=".25" /><stop offset="1" stopColor="#38e2c3" stopOpacity="0" /></linearGradient></defs><path d="M0 20H360M0 50H360M0 80H360" stroke="#233344" strokeDasharray="3 4" /><path d="M0 83C18 83 24 70 43 72S71 88 93 66S125 64 142 54S173 68 191 45S220 51 240 33S270 48 290 28S320 33 340 13S352 11 360 7V100H0Z" fill="url(#chartFill)"/><path d="M0 83C18 83 24 70 43 72S71 88 93 66S125 64 142 54S173 68 191 45S220 51 240 33S270 48 290 28S320 33 340 13S352 11 360 7" stroke="#43ebcb" strokeWidth="2.5" strokeLinecap="round"/><circle cx="340" cy="13" r="4" fill="#43ebcb" stroke="#102330" strokeWidth="2" /></svg><div className="dashboard__months"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span></div></div>
@@ -119,22 +119,23 @@ function Hero() {
         <div className="hero__content">
           <div className="hero__badge"><span><i /></span> YOUR BUSINESS. BUILT BETTER. <ChevronRight size={13} /></div>
           <h1 id="hero-title">Websites That<br /><span>Grow Your</span><br />Business<span className="hero__period">.</span></h1>
-          <p className="hero__description">DigiDev builds fast, modern, conversion-focused websites — designed to turn visitors into customers.</p>
+          <p className="hero__description">DigiDex builds fast, modern, conversion-focused websites — designed to turn visitors into customers.</p>
           <div className="hero__actions"><Button href="#contact">Get a Free Quote <ArrowUpRight size={21} strokeWidth={2.3} /></Button><Button href="#work" secondary><Play size={16} strokeWidth={2} /> See Our Work</Button></div>
           <div className="hero__trust"><div className="hero__trust-icon"><Check size={15} strokeWidth={2.6} /></div><span>No fluff. No pressure. <strong>Just better websites.</strong></span></div>
         </div>
         <Dashboard />
       </div>
-      <div className="container hero__bottom"><div><span className="hero__bottom-line" /> <span>SMALL DETAILS. <strong>BIG DIFFERENCE.</strong></span></div><div className="hero__features"><span><Zap size={17} /> Fast by default</span><span><Smartphone size={17} /> Mobile-first</span><span><Search size={17} /> SEO-ready</span><span><MousePointer2 size={17} /> Built to convert</span></div><a href="#why-digidev" className="hero__scroll" aria-label="Scroll to why DigiDev"><ArrowDown size={19} /></a></div>
+      <div className="container hero__bottom"><div><span className="hero__bottom-line" /> <span>SMALL DETAILS. <strong>BIG DIFFERENCE.</strong></span></div><div className="hero__features"><span><Zap size={17} /> Fast by default</span><span><Smartphone size={17} /> Mobile-first</span><span><Search size={17} /> SEO-ready</span><span><MousePointer2 size={17} /> Built to convert</span></div><a href="#why-digidex" className="hero__scroll" aria-label="Scroll to why DigiDex"><ArrowDown size={19} /></a></div>
     </section>
   );
 }
 
 function Why() {
   return (
-    <section id="why-digidev" className="section why" aria-labelledby="why-heading">
+    <section id="why-digidex" className="section why" aria-labelledby="why-heading">
+      <span id="why-digidev" aria-hidden="true" />
       <div className="container">
-        <div id="why-heading"><SectionIntro eyebrow="01 / WHY CHOOSE DIGIDEV" title="Not just a website." accent="A better way to grow." description="We don’t just build websites — we build growth engines. Good design, smart development, and a little extra care to help your business move forward." /></div>
+        <div id="why-heading"><SectionIntro eyebrow="01 / WHY CHOOSE DIGIDEX" title="Not just a website." accent="A better way to grow." description="We don’t just build websites — we build growth engines. Good design, smart development, and a little extra care to help your business move forward." /></div>
         <div className="benefits-grid">{benefits.map(({ icon: Icon, title, description }, index) => <article className="benefit-card reveal" key={title}><div className="card-top"><span className="icon-box"><Icon size={23} strokeWidth={1.8} /></span><span className="card-number">0{index + 1}</span></div><h3>{title}</h3><p>{description}</p></article>)}</div>
         <div className="why__note"><Sparkles size={17} /><span>Good people. Good work. <strong>Good things grow together.</strong></span></div>
       </div>
@@ -266,7 +267,7 @@ function Contact({ selectedService, clearSelection }) {
 }
 
 function Footer() {
-  return <footer className="footer"><div className="container"><div className="footer__main"><div className="footer__brand"><Logo footer /><p>Developed to grow<span>.</span></p><span>Good websites. Good people. Good things ahead.</span></div><div className="footer__links"><div><h3>THE GOOD STUFF.</h3><a href="#why-digidev">Why DigiDev</a><a href="#services">Services</a><a href="#work">Our Work</a></div><div><h3>LET’S GET TO IT.</h3><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Get in touch</a></div></div><div className="footer__social"><h3>GOOD TO CONNECT.</h3><SocialLinks footer /><a href={`mailto:${contactEmail}`}>{contactEmail} <ArrowUpRight size={15} /></a></div></div><div className="footer__bottom"><span>© {new Date().getFullYear()} DigiDev. All rights reserved.</span><span>Made with care<span className="footer__heart">♥</span>and a little ambition.</span><a href="#home">Back to top <ArrowUpRight size={15} /></a></div></div></footer>;
+  return <footer className="footer"><div className="container"><div className="footer__main"><div className="footer__brand"><Logo footer /><p>Developed to grow<span>.</span></p><span>Good websites. Good people. Good things ahead.</span></div><div className="footer__links"><div><h3>THE GOOD STUFF.</h3><a href="#why-digidex">Why DigiDex</a><a href="#services">Services</a><a href="#work">Our Work</a></div><div><h3>LET’S GET TO IT.</h3><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Get in touch</a></div></div><div className="footer__social"><h3>GOOD TO CONNECT.</h3><SocialLinks footer /><a href={`mailto:${contactEmail}`}>{contactEmail} <ArrowUpRight size={15} /></a></div></div><div className="footer__bottom"><span>© {new Date().getFullYear()} DigiDex. All rights reserved.</span><span>Made with care<span className="footer__heart">♥</span>and a little ambition.</span><a href="#home">Back to top <ArrowUpRight size={15} /></a></div></div></footer>;
 }
 
 export default function App() {
